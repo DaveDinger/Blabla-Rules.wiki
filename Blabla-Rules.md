@@ -1,1 +1,2 @@
-Blabla Rules
+Blabla rules
+GPL3 rules
