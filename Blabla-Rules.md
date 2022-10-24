@@ -9,3 +9,5 @@
 9.
 10.
 11. [Primes rule](https://github.com/DaveDinger/Blabla-Rules/wiki/Prime-Rules)
+12.
+13. [Feedback rules](https://github.com/DaveDinger/Blabla-Rules/wiki/Feedback-Rules)
