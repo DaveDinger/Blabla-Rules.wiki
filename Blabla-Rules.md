@@ -2,3 +2,4 @@
 2. [GPL3 rules](https://www.gnu.org/licenses/gpl-3.0.en.html)
 3. [AI content rules](https://github.com/DaveDinger/Blabla-Rules/wiki/AI-Content-Rules)
 4. [Documentation Rules](https://github.com/DaveDinger/Blabla-Rules/wiki/Documentation-Rules)
+5. [Root rules](https://soundcloud.com/dave-dinger#:~:text=doing%20blabla%20in,there%20be%20blabla!)
