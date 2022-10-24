@@ -15,3 +15,9 @@
 15. 
 16. 
 17. [AI code rules](https://github.com/DaveDinger/Blabla-Rules/wiki/AI-Code-Rules)
+18. 
+19. [Minimalism rules](https://github.com/DaveDinger/Blabla-Rules/wiki/Minimalism-Rules)
+20. 
+21. 
+22. 
+23. [AI music rules](https://github.com/DaveDinger/Blabla-Rules/wiki/AI-Music-Rules)
