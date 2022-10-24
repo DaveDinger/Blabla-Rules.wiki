@@ -1,1 +1,1 @@
-AI content rules
+1. AI content rules
