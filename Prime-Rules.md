@@ -1,0 +1,1 @@
+1. [Primes rule](https://en.wikipedia.org/wiki/List_of_prime_numbers)
