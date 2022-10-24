@@ -3,4 +3,4 @@
 3. [AI content rules](https://github.com/DaveDinger/Blabla-Rules/wiki/AI-Content-Rules)
 5. [Documentation Rules](https://github.com/DaveDinger/Blabla-Rules/wiki/Documentation-Rules)
 7. [Root rules](https://soundcloud.com/dave-dinger#:~:text=doing%20blabla%20in,there%20be%20blabla!)
-11.[Prime rules](https://github.com/DaveDinger/Blabla-Rules/wiki/Prime-Rules)
+11. [Primes rule](https://github.com/DaveDinger/Blabla-Rules/wiki/Prime-Rules)
